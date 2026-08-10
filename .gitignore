@@ -1,0 +1,15 @@
+# Python environment
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# Data & Local Vector Databases
+data/vector_db/
+*.faiss
+*.pkl
+.chroma/
+chroma_db/
